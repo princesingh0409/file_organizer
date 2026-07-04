@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📂 Automated File Organizer
 
 A Python script that automatically organizes files into folders based on their file extensions.
@@ -81,3 +82,7 @@ Downloads
 prince singh
 
 Internship ID: CITS5484
+=======
+# file_organizer
+file organize
+>>>>>>> bb18f06cf6ac171f711816ec091198e33f87370f
